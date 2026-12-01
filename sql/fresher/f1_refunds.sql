@@ -1,4 +1,3 @@
--- F1. Bảng yêu cầu hoàn tiền (xem đề). Viết MỘT câu CREATE TABLE bên dưới, kết thúc bằng dấu ;
 CREATE TABLE refunds (
     id         BIGINT AUTO_INCREMENT PRIMARY KEY,
     booking_id BIGINT       NOT NULL UNIQUE,

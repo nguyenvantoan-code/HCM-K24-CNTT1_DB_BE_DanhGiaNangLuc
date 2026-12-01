@@ -1,4 +1,3 @@
--- I2. Suất chiếu phim hành động từ 04/12 đến 06/12 (xem đề). Viết MỘT câu SELECT bên dưới, kết thúc bằng dấu ;
 SELECT m.title, r.name AS room_name, s.start_time
 FROM showtimes s
 JOIN movies m ON s.movie_id = m.id
